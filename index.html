@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salvador Tour - Guia Turístico</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1E3A8A 0%, #065F46 50%, #F59E0B 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-4">
+                    <i data-feather="map" class="text-yellow-500"></i>
+                    <span class="font-semibold text-gray-900 text-lg">Salvador Tour</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-yellow-600 font-medium">Home</a>
+                    <a href="#pontos-turisticos" class="text-gray-500 hover:text-yellow-600 transition">Pontos Turísticos</a>
+                    <a href="#contato" class="text-gray-500 hover:text-yellow-600 transition">Contato</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="mobile-menu-button p-2 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero-gradient text-white py-20">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">Descubra a magia de Salvador</h1>
+                    <p class="text-xl mb-8">A primeira capital do Brasil, onde a cultura africana se mistura com a história colonial em cada esquina.</p>
+                    <a href="#pontos-turisticos" class="bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-3 px-6 rounded-full transition duration-300 inline-flex items-center">
+                        Explorar <i data-feather="arrow-right" class="ml-2"></i>
+                    </a>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <img src="http://static.photos/travel/1200x630/42" alt="Vista de Salvador" class="rounded-lg shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pontos Turísticos -->
+    <section id="pontos-turisticos" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Pontos Turísticos</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Conheça os lugares mais emblemáticos da capital baiana</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Pelourinho -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md transition duration-300 card-hover" data-aos="fade-up">
+                    <img src="https://videos.openai.com/vg-assets/assets%2Ftask_01k4ghphgpejxrmd0gx5pseb0h%2F1757197129_img_1.webp?st=2025-09-06T20%3A44%3A00Z&se=2025-09-12T21%3A44%3A00Z&sks=b&skt=2025-09-06T20%3A44%3A00Z&ske=2025-09-12T21%3A44%3A00Z&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skoid=8ebb0df1-a278-4e2e-9c20-f2d373479b3a&skv=2019-02-02&sv=2018-11-09&sr=b&sp=r&spr=https%2Chttp&sig=ot%2FTzijChjFBjXSQWySSf0kvRTAH2oz49aox21oKOLM%3D&az=oaivgprodscus" alt="Pelourinho" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Pelourinho</h3>
+                        <p class="text-gray-600 mb-4">O coração histórico de Salvador, com suas ruas de paralelepípedos e casarões coloridos do século XVIII.</p>
+                        <a href="#" class="text-yellow-600 font-medium inline-flex items-center">
+                            Saiba mais <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Elevador Lacerda -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md transition duration-300 card-hover" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Elevador_Lacerda_7610.jpg" alt="Elevador Lacerda" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Elevador Lacerda</h3>
+                        <p class="text-gray-600 mb-4">Cartão-postal da cidade, conecta a Cidade Baixa à Cidade Alta com vista panorâmica da Baía de Todos-os-Santos.</p>
+                        <a href="#" class="text-yellow-600 font-medium inline-flex items-center">
+                            Saiba mais <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Farol da Barra -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md transition duration-300 card-hover" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://videos.openai.com/vg-assets/assets%2Ftask_01k4gj9gpcf3zt4414anmwbfgc%2F1757197751_img_0.webp?st=2025-09-06T20%3A46%3A35Z&se=2025-09-12T21%3A46%3A35Z&sks=b&skt=2025-09-06T20%3A46%3A35Z&ske=2025-09-12T21%3A46%3A35Z&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skoid=8ebb0df1-a278-4e2e-9c20-f2d373479b3a&skv=2019-02-02&sv=2018-11-09&sr=b&sp=r&spr=https%2Chttp&sig=RXYs1%2FweN%2B5i8vIwor1NdEM8sjqRmY6TGOyBilSUCWA%3D&az=oaivgprodscus" alt="Farol da Barra" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Farol da Barra</h3>
+                        <p class="text-gray-600 mb-4">Localizado no Forte de Santo Antônio, é um dos melhores lugares para apreciar o pôr do sol em Salvador.</p>
+                        <a href="#" class="text-yellow-600 font-medium inline-flex items-center">
+                            Saiba mais <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Mercado Modelo -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md transition duration-300 card-hover" data-aos="fade-up">
+                    <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/6d/f0/c1/vista.jpg?h=1200&s=1&w=1200" alt="Mercado Modelo" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Mercado Modelo</h3>
+                        <p class="text-gray-600 mb-4">Tradicional mercado de artesanato com mais de 200 lojas e restaurantes de comida baiana.</p>
+                        <a href="#" class="text-yellow-600 font-medium inline-flex items-center">
+                            Saiba mais <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Igreja do Bonfim -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md transition duration-300 card-hover" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Igreja_de_Nosso_Senhor_do_Bonfim_Salvador_2021-7341.jpg" alt="Igreja do Bonfim" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Igreja do Bonfim</h3>
+                        <p class="text-gray-600 mb-4">Famosa pelas fitinhas coloridas e pela Lavagem do Bonfim, uma das maiores festas religiosas da Bahia.</p>
+                        <a href="#" class="text-yellow-600 font-medium inline-flex items-center">
+                            Saiba mais <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Praia do Porto da Barra -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md transition duration-300 card-hover" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://videos.openai.com/vg-assets/assets%2Ftask_01k4gkearsfx0t3zp1j6kpekr7%2F1757198942_img_1.webp?st=2025-09-06T21%3A41%3A36Z&se=2025-09-12T22%3A41%3A36Z&sks=b&skt=2025-09-06T21%3A41%3A36Z&ske=2025-09-12T22%3A41%3A36Z&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skoid=8ebb0df1-a278-4e2e-9c20-f2d373479b3a&skv=2019-02-02&sv=2018-11-09&sr=b&sp=r&spr=https%2Chttp&sig=XIymhsv3V6RfjrVYW1zpLAiAWx5ZwgVu8ZqI330bQq8%3D&az=oaivgprodscus" alt="Praia do Porto da Barra" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Praia do Porto da Barra</h3>
+                        <p class="text-gray-600 mb-4">Uma das praias mais famosas da cidade, com águas calmas e vista privilegiada para o Farol da Barra.</p>
+                        <a href="#" class="text-yellow-600 font-medium inline-flex items-center">
+                            Saiba mais <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-16 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Fale Conosco</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Tem dúvidas sobre Salvador? Entre em contato com nossa equipe</p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-md p-8 max-w-3xl mx-auto" data-aos="fade-up">
+                <form>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="nome" class="block text-gray-700 mb-2">Nome</label>
+                            <input type="text" id="nome" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <label for="mensagem" class="block text-gray-700 mb-2">Mensagem</label>
+                        <textarea id="mensagem" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500"></textarea>
+                    </div>
+                    <button type="submit" class="bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-3 px-6 rounded-full transition duration-300 inline-flex items-center">
+                        Enviar Mensagem <i data-feather="send" class="ml-2"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <i data-feather="map" class="text-yellow-500"></i>
+                        <span class="font-semibold">Salvador Tour</span>
+                    </div>
+                    <p class="text-gray-400 mt-2">O melhor guia turístico da capital baiana</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-yellow-500 transition">
+                        <i data-feather="facebook"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-yellow-500 transition">
+                        <i data-feather="instagram"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-yellow-500 transition">
+                        <i data-feather="twitter"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2023 Salvador Tour. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+
+        // Smooth scroll animation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 20,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Theme toggle
+        const themeToggle = document.createElement('div');
+        themeToggle.className = 'fixed bottom-6 right-6 z-50';
+        themeToggle.innerHTML = `
+            <button id="themeToggle" class="bg-yellow-500 hover:bg-yellow-600 text-white p-3 rounded-full shadow-lg transition">
+                <i data-feather="moon"></i>
+            </button>
+        `;
+        document.body.appendChild(themeToggle);
+        feather.replace();
+
+        const themeToggleBtn = document.getElementById('themeToggle');
+        let darkMode = false;
+
+        themeToggleBtn.addEventListener('click', () => {
+            darkMode = !darkMode;
+            if (darkMode) {
+                document.documentElement.classList.add('dark');
+                themeToggleBtn.innerHTML = '<i data-feather="sun"></i>';
+                themeToggleBtn.className = 'bg-gray-800 hover:bg-gray-700 text-white p-3 rounded-full shadow-lg transition';
+            } else {
+                document.documentElement.classList.remove('dark');
+                themeToggleBtn.innerHTML = '<i data-feather="moon"></i>';
+                themeToggleBtn.className = 'bg-yellow-500 hover:bg-yellow-600 text-white p-3 rounded-full shadow-lg transition';
+            }
+            feather.replace();
+        });
+    </script>
+
+    <style>
+        .dark {
+            --tw-bg-opacity: 1;
+            background-color: rgb(17 24 39 / var(--tw-bg-opacity));
+        }
+        .dark .bg-white {
+            background-color: rgb(31 41 55 / var(--tw-bg-opacity));
+        }
+        .dark .text-gray-900 {
+            color: rgb(243 244 246 / var(--tw-text-opacity));
+        }
+        .dark .text-gray-600 {
+            color: rgb(156 163 175 / var(--tw-text-opacity));
+        }
+        .dark .bg-gray-100 {
+            background-color: rgb(31 41 55 / var(--tw-bg-opacity));
+        }
+        .dark .border-gray-300 {
+            border-color: rgb(75 85 99 / var(--tw-border-opacity));
+        }
+        .dark .text-gray-700 {
+            color: rgb(209 213 219 / var(--tw-text-opacity));
+        }
+    </style>
+</body>
+</html>
